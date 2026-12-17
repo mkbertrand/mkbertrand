@@ -1,6 +1,6 @@
 ### Hi! I'm Miles Bertrand.
 
-## Code is the means, not the end.
+## Hi
 
 I'm a recent graduate of Duquesne University with a B.S. in Mathematics and a B.A. in Philosophy and Catholic Studies, with a minor in Psychology. While my mathematics degree may have more traditional associations with computer science, I am also formed heavily by my education in Philosophy.  I love solving problems and iteratively refining to more and more simple solutions, and I find my work justified when it actually changes the real world, even in small ways.
 
