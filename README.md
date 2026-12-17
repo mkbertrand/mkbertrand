@@ -16,7 +16,7 @@ I proactively study new tools that I believe will prove useful later.
 
 I'm mostly working on the Liber Usualis Project, a web application designed to make Catholic liturgy simple, streamlined, and accessible to the general public.
 
-This means I develop the AlpineJS frontend and the Python backend and data pipeline.
+This means I develop the vanilla JS frontend and the Python backend and data pipeline.
 
 I'm also actively developing tools for ingesting social media messages and analyzing communities and persons using Playwright, SQLite, and various statistical and AI tools; these are not available on my public GitHub.
 
